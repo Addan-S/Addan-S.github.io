@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090b0a">
+    <meta name="description" content="Syed Shadab — Full-Stack Developer.">
+    <title>syed.dev — Syed Shadab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="ambient"></div>
+    <header class="site-header wrap">
+        <a class="brand" href="#home" aria-label="syed.dev home"><span class="brand-mark">s.</span><span>syed<span
+                    class="muted">.dev</span></span></a>
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <nav class="nav">
+            <a class="active" href="#home">home</a><a href="#projects">projects</a><a href="#contact">contact</a>
+            <a href="#blog">blog</a><a href="#about">about</a><a href="#recommendations">recommendations</a>
+        </nav>
+        <span class="header-status"><i></i> AVAILABLE</span>
+    </header>
+
+    <main id="home" class="wrap">
+        <section class="hero section">
+            <div class="eyebrow"><span class="pulse"></span> AVAILABLE <span class="dot">·</span> open to roles &amp;
+                freelance</div>
+            <div class="hero-grid">
+                <div class="hero-copy">
+                    <div class="prompt-line"><span class="prompt">$</span> <span class="typing">whoami</span></div>
+                    <h1>hi, I'm <span>Syed</span><b class="cursor">_</b></h1>
+                    <p class="role">Full-Stack Developer <span>|</span> NYC ↔ Remote</p>
+                    <p class="intro">I build and ship production software end-to-end, web and mobile: real-time trading
+                        dashboards, React Native apps in the stores, the design systems beneath them. In 7 years I've
+                        gone from frontend to full-stack, and lately I've been wiring local LLMs into real product
+                        surfaces. <span class="green">syed.dev</span>, the site you're reading, is the latest.</p>
+                    <div class="hero-actions"><a class="btn primary" href="#contact">get in touch <span>↗</span></a><a
+                            class="btn secondary" href="#projects">ls projects/ <span>→</span></a></div>
+                </div>
+                <aside class="terminal-card" aria-label="Ask me terminal">
+                    <div class="terminal-top">
+                        <div class="lights"><i></i><i></i><i></i></div><span>~/ask-me.sh</span><span
+                            class="terminal-live">READY</span>
+                    </div>
+                    <div class="terminal-body">
+                        <div class="terminal-title">~/ask-me.sh ready</div>
+                        <div class="system-label">// system</div>
+                        <p class="system-copy">connected to <span class="green">Syed.dev</span> — ask anything.</p>
+                        <div class="suggestions">
+                            <button data-question="What is your stack?">what is your stack?</button>
+                            <button data-question="Are you available for hire?">are you available for hire?</button>
+                            <button data-question="Tell me about a recent project">tell me about a recent
+                                project</button>
+                            <button data-question="How do you self-host?">how do you self-host?</button>
+                        </div>
+                        <div class="chat-output" id="chat-output" aria-live="polite"></div>
+                        <form id="ask-form" class="ask-form"><label for="ask-input">›</label><input id="ask-input"
+                                placeholder="ask anything about syed" autocomplete="off"><button
+                                aria-label="Send question">↵</button></form>
+                    </div>
+                </aside>
+            </div>
+            <div class="hero-foot"><span>SCROLL TO EXPLORE <span class="down">↓</span></span><span>44°48' N&nbsp; 20°27'
+                    E</span></div>
+        </section>
+
+        <section id="about" class="section about-strip">
+            <div class="section-kicker"><span>01</span> ABOUT</div>
+            <div>
+                <h2>Engineering with a<br><em>product mindset.</em></h2>
+            </div>
+            <p>From first commit to production deployment, I care about the details that make software feel considered:
+                speed, clarity, reliability, and the small interactions people remember.</p>
+        </section>
+
+        <section id="projects" class="section projects">
+            <div class="section-head">
+                <div> 
+                    <div class="section-kicker"><span>02</span> FEATURED WORK</div>
+                    <h2>Selected projects<span class="green">.</span></h2>
+                </div>
+                <div class="project-count"><span>~/projects/featured</span><strong>1 <i>of</i> 12 visible</strong></div>
+            </div>
+            <div class="project-grid">
+                <article class="project-card">
+                    <div class="project-visual thrust">
+                        <div class="visual-top"><span>Client Flow AI</span><span>● LIVE</span> 
+                        </div> 
+                    <div class="project-image">
+                       <img 
+                        src="Preview_Screenshot_1.png"
+                        alt="ClientFlow AI mobile application"
+                        class="project-image"
+                        />
+                    </div>
+                    <div class="project-meta"><span>[01]</span><span>2026 <i>·</i> Fullstack Engineer</span></div>
+                    <h2><b>Client Flow AI</b> <span>— AI Leads Generator</span></h2>
+                    
+                    <p>ClientFlow AI is an AI-powered coaching platform designed to help real estate professionals
+                        improve sales performance, generate more leads, master objection handling, and close more deals.
+                    </p>
+                    <div class="tags"><span>Typescript</span><span>Supabase</span><span>WEBSOCKETS</span><span>AI
+                            Leads</span></div>
+                </article>
+                <!--<article class="project-card">
+          <div class="project-visual football"><div class="score-head"><span>FUD BALL LIVE</span><span>LIVE MATCH</span></div><div class="match"><div class="team"><b>ARS</b><small>ARSENAL</small></div><strong>2 <i>:</i> 1</strong><div class="team"><b>CHE</b><small>CHELSEA</small></div></div><div class="match-time">72:14 <span>PREMIER LEAGUE</span></div><div class="vote"><span>WHO SCORES NEXT?</span><b>ARSENAL 64%　 CHELSEA 36%</b><div><i></i></div></div></div>
+          <div class="project-meta"><span>[02]</span><span>2023 <i>·</i> Frontend Lead</span></div>
+          <h3>FudbalLive <span>— Live Football Prediction App</span></h3><p>Real time social football prediction app for friend groups. Led 3 engineers from scratch to live on both the App Store and Google Play.</p>
+          <div class="tags"><span>REACT NATIVE</span><span>TEAM LEAD</span><span>MOBILE</span></div>
+        </article> -->
+                <!--<article class="project-card">
+          <div class="project-visual skylead"><div class="flow-head"><span>SKYLEAD / FLOW BUILDER</span><span>● SAVED</span></div><div class="flow-canvas"><div class="flow-node">◉ &nbsp;Start campaign</div><div class="flow-connector"></div><div class="flow-node highlighted">↗ &nbsp;Visit profile</div><div class="flow-connector"></div><div class="flow-node">◇ &nbsp;Send connection</div></div><div class="flow-footer">AUTOMATION WORKFLOW <span>v2.4.0</span></div></div>
+          <div class="project-meta"><span>[03]</span><span>2021 <i>·</i> Frontend Developer</span></div>
+          <h3>Skylead <span>— LinkedIn Automation</span></h3><p>Reduced whitelabel build time from hours to minutes on Skylead, a LinkedIn automation SaaS with CSS variables, dark mode, and React Flow optimisations.</p>
+          <div class="tags"><span>REACT</span><span>CSS SYSTEMS</span><span>REACT FLOW</span></div>
+          <a class="text-link" href="https://skylead.io" target="_blank" rel="noreferrer">↗ live project</a>
+        </article> -->
+            </div>
+            <a class="all-projects" href="#contact"><span>$ ls -al /projects/</span><span>list all projects
+                    <b>↗</b></span></a>
+        </section>
+
+        <section id="contact" class="section contact">
+            <div class="section-kicker"><span>03</span> GET IN TOUCH</div>
+            <div class="contact-grid">
+                <div class="contact-copy">
+                    <h2>Let's build<br>something<span class="green">.</span></h2>
+                    <p class="availability"><i></i> replies in &lt; 24h</p>
+                    <!--<a class="email-link" href="mailto:hello@akkila.dev">hello@syed.dev <span>→</span></a>-->
+                    <div class="details">
+                        <div><small>STATUS</small><span>accepting work · Q3 2026</span></div>
+                        <div><small>STACK</small><span>TS / Next / Postgres / LLMs</span></div>
+                        <div><small>GITHUB</small><a href="https://github.com/Addan-S" target="_blank"
+                                rel="noreferrer">@syed ↗</a></div>
+                        <div><small>LINKEDIN</small><a href="https://linkedin.com/in/syed-shadab" target="_blank"
+                                rel="noreferrer">in/syed-shadab ↗</a></div>
+                    </div>
+                </div>
+                <form id="contact-form" class="contact-form">
+                    <label for="name">NAME<span>*</span></label><input id="name" name="name" required
+                        placeholder="Your name">
+                    <label for="email">EMAIL<span>*</span></label><input id="email" name="email" type="email" required
+                        placeholder="you@example.com">
+                    <label for="message">MESSAGE<span>*</span></label><textarea id="message" name="message" rows="5"
+                        required placeholder="Tell me what you're thinking…"></textarea>
+                    <div class="form-bottom"><span>protected · rate-limited</span><button class="btn primary"
+                            type="submit">send message <b>↗</b></button></div>
+                    <p id="form-status" class="form-status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+        <section id="blog" class="minimal-anchor"><span>04 / NOTES</span>
+            <p>Occasional notes on engineering, product, and building things.</p>
+        </section>
+        <section id="recommendations" class="minimal-anchor"><span>05 / RECOMMENDATIONS</span>
+            <p>Good work is a team sport. References available on request.</p>
+        </section>
+    </main>
+
+    <footer class="footer wrap"><a class="brand" href="#home"><span class="brand-mark">S.</span><span>syed<span
+                    class="muted">.dev</span></span></a><span>© 2026 syed-shadab · built fullstack, deployed from
+            cloudfare, self-hosted</span>
+        <div><a href="/rss.xml">/rss.xml</a><a href="/sitemap.xml">/sitemap.xml</a><a
+                href="https://github.com/Addan-S">github ↗</a><a href="https://linkedin.com/in/syed-shadab">linkedin
+                ↗</a></div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

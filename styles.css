@@ -498,7 +498,7 @@
  }
 
  .project-card {
-     min-width: 0
+     min-width: fit-content
  }
 
  .project-visual {
